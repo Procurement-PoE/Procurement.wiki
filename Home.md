@@ -1,1 +1,1 @@
-Welcome to the Procurement wiki!
+The official Procurement wiki is hosted at [https://code.google.com/p/procurement/w/list](https://code.google.com/p/procurement/w/list)

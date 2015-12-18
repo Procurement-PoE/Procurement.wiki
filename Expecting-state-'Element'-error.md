@@ -1,3 +1,12 @@
+## UPDATE:
+
+Procurement 1.9.8-RC1 has been released:
+
+https://github.com/Stickymaddness/Procurement/releases/tag/1.9.8-RC1
+
+Please retest with this version, if you are using sessionID first log out of the forum, clear your cookies and then log back in using the POESESSID cookie to get your sessionID.
+
+
 # Expecting state 'Element' error
 
 This highly annoying issue appeared shortly after the PoE 2.1 content update. The problem with this error is that it is incredibly difficult to resolve as in most cases the issue is on GGG's side and there is no quick solution that works for everyone.
